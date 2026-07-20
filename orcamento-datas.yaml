@@ -1,0 +1,197 @@
+# Calendário do Ciclo Orçamentário Brasileiro
+# ====================================================
+# Semente de datas para o gerador calendario-legislativo.py.
+# Edite manualmente a cada biênio com base no cronograma publicado pela
+# Secretaria de Orçamento Federal (SOF) do Ministério do Planejamento:
+#   https://www.gov.br/planejamento/pt-br/assuntos/orcamento
+#
+# Tipos de entrada:
+#   recorrente_anual:  repete todo ano dentro do biênio (datas fixas ou regras)
+#   bienio:            entradas específicas de um biênio (datas absolutas)
+#   recesso:           períodos bloqueados (_busy_) por CF art. 57 §4º
+#
+# Campos de cada entrada:
+#   slug:        identificador estável (vira parte do UID do evento)
+#   summary:     título curto exibido no calendário
+#   description: descrição longa (quebras de linha como "\n")
+#   base_legal:  citação normativa (CF, ADCT, LRF, LDO...)
+#   fonte:       URL canônica para a data/regra
+#   data:        "YYYY-MM-DD" (para bienio) ou omitido para recorrente_anual
+#   mes_dia:     "MM-DD" (para recorrente_anual fixa)
+#   regra:       nome de regra derivada (ver calendario-legislativo.py)
+#   lembretes:   lista de offsets antes do evento (ex: ["-P7D", "-P1D"])
+#   categoria:   rótulo de CATEGORY do iCalendar
+#
+# Regras suportadas pelo gerador:
+#   sancao_loa:           30 dias após o envio do PLN (CF art. 66)
+#   apreciacao_veto:      30 dias após a sanção/veto (CF art. 66 §6º)
+#   cronograma_desvinc:   15 dias após a sanção da LOA (LRF art. 8º)
+#   inicio_sessao:        02/02 (CF art. 57)
+#   fim_sessao:           22/12 (CF art. 57)
+#   recesso_parlamentar:  23/12 a 01/02 (CF art. 57 §4º)
+#   recesso_julho:        01/07 a 31/07 (CF art. 57 §4º)
+#   rao_bimestral:        30 dias após o fim de cada bimestre (LRF art. 113)
+#   rgf_quadrimestral:    30 dias após o fim de cada quadrimestre (LRF art. 55)
+
+bienio: "2026-2029"
+calendario_tz: "America/Saopaulo"
+organizador: "wramalho.github.io"
+
+recorrente_anual:
+  - slug: envio-pldo
+    summary: "Prazo: Envio do PLDO ao Congresso"
+    description: |
+      Prazo final para o Presidente da República encaminhar o Projeto de Lei
+      de Diretrizes Orçamentárias (PLDO) ao Congresso Nacional.
+    base_legal: "CF art. 165 §2º"
+    fonte: "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+    mes_dia: "03-31"
+    lembretes: ["-P15D", "-P7D", "-P1D"]
+    categoria: "Ciclo Orçamentário"
+
+  - slug: reabertura-creditos-adicionais
+    summary: "Prazo: Reabertura de créditos adicionais"
+    description: |
+      Limite para reabertura, no exercício, dos créditos adicionais
+      abertos nos últimos quatro meses do exercício anterior.
+    base_legal: "ADCT art. 35 §2º II; LRF art. 17 §7º"
+    fonte: "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+    mes_dia: "06-30"
+    lembretes: ["-P7D", "-P1D"]
+    categoria: "Ciclo Orçamentário"
+
+  - slug: envio-pln-loa
+    summary: "Prazo: Envio do PLN/LOA ao Congresso"
+    description: |
+      Prazo final para o Presidente da República encaminhar o Projeto de
+      Lei Orçamentária Anual (LOA / PLN) ao Congresso Nacional.
+    base_legal: "CF art. 165 §5º; ADCT art. 35 §2º III"
+    fonte: "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+    mes_dia: "08-31"
+    lembretes: ["-P15D", "-P7D", "-P1D"]
+    categoria: "Ciclo Orçamentário"
+
+  - slug: sancao-loa
+    summary: "Prazo: Sanção/Veto da LOA (30 dias após envio)"
+    description: |
+      Prazo de 30 dias contados do recebimento do projeto de lei para
+      sanção ou veto presidencial (aplica-se à LOA após aprovação pelo
+      Congresso). Data derivada automaticamente.
+    base_legal: "CF art. 66"
+    fonte: "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+    regra: sancao_loa
+    lembretes: ["-P7D", "-P1D"]
+    categoria: "Ciclo Orçamentário"
+
+  - slug: apreciacao-veto
+    summary: "Prazo: Apreciação de veto pela CN (30 dias)"
+    description: |
+      Sessão conjunta do Congresso Nacional para apreciar o veto presidencial
+      em até 30 dias (sustação do veto). Data derivada automaticamente.
+    base_legal: "CF art. 66 §6º"
+    fonte: "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+    regra: apreciacao_veto
+    lembretes: ["-P7D", "-P1D"]
+    categoria: "Ciclo Orçamentário"
+
+  - slug: cronograma-desvinc
+    summary: "Prazo: Cronograma mensal de desvinculação (15 dias após sanção)"
+    description: |
+      Até o 15º dia após a sanção da LOA, o Poder Executivo publicará o
+      cronograma mensal de desembolso e desvinculação de dotações.
+    base_legal: "LRF art. 8º"
+    fonte: "https://www.planalto.gov.br/ccivil_03/leis/lcp101.htm"
+    regra: cronograma_desvinc
+    lembretes: ["-P3D"]
+    categoria: "Ciclo Orçamentário"
+
+  - slug: inicio-sessao-legislativa
+    summary: "Início da Sessão Legislativa Ordinária"
+    description: |
+      A sessão legislativa ordinária inicia-se em 2 de fevereiro e prolonga-se
+      até 22 de dezembro, com recesso de 23 de dezembro a 2 de fevereiro.
+    base_legal: "CF art. 57"
+    fonte: "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+    regra: inicio_sessao
+    lembretes: ["-P3D"]
+    categoria: "Calendário Legislativo"
+
+  - slug: fim-sessao-legislativa
+    summary: "Fim da Sessão Legislativa Ordinária"
+    description: |
+      A sessão legislativa ordinária encerra-se em 22 de dezembro, com início
+      do recesso parlamentar em 23 de dezembro.
+    base_legal: "CF art. 57"
+    fonte: "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+    regra: fim_sessao
+    lembretes: ["-P3D"]
+    categoria: "Calendário Legislativo"
+
+  - slug: rao-bimestral
+    summary: "Prazo: Relatório de Avaliação do Orçamento (RAO bimestral)"
+    description: |
+      Até 30 dias após o encerramento de cada bimestre, o Poder Executivo
+      emitirá relatório de avaliação do cumprimento das metas fiscais.
+    base_legal: "LRF art. 113"
+    fonte: "https://www.planalto.gov.br/ccivil_03/leis/lcp101.htm"
+    regra: rao_bimestral
+    lembretes: ["-P3D"]
+    categoria: "Fiscal - LRF"
+
+  - slug: rgf-quadrimestral
+    summary: "Prazo: Relatório de Gestão Fiscal (RGF quadrimestral)"
+    description: |
+      Até 30 dias após o encerramento de cada quadrimestre, o Presidente da
+      República, os Governadores e os Prefeitos publicarão o Relatório de
+      Gestão Fiscal (RGF).
+    base_legal: "LRF art. 55"
+    fonte: "https://www.planalto.gov.br/ccivil_03/leis/lcp101.htm"
+    regra: rgf_quadrimestral
+    lembretes: ["-P3D"]
+    categoria: "Fiscal - LRF"
+
+recessos:
+  - slug: recesso-parlamentar-dez-fev
+    summary: "Recesso Parlamentar (dez–fev)"
+    description: |
+      Recesso parlamentar do Congresso Nacional de 23 de dezembro a 2 de
+      fevereiro (CF art. 57 §4º). Evento _busy_ de dia inteiro.
+    base_legal: "CF art. 57 §4º"
+    fonte: "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+    regra: recesso_parlamentar
+    categoria: "Recesso"
+
+  - slug: recesso-parlamentar-julho
+    summary: "Recesso Parlamentar (julho)"
+    description: |
+      Recesso parlamentar do Congresso Nacional de 1º a 31 de julho
+      (CF art. 57 §4º). Evento _busy_ de dia inteiro.
+    base_legal: "CF art. 57 §4º"
+    fonte: "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+    regra: recesso_julho
+    categoria: "Recesso"
+
+# Entradas específicas do biênio (datas absolutas). Atualize ao trocar de PPA.
+bienio_especifico:
+  - slug: mensagem-ppa-2026
+    summary: "Envio da Mensagem de Alteração do PPA 2025-2028"
+    description: |
+      Mensagem presidencial propondo alteração do Plano Plurianual vigente
+      para adequação ao novo mandato. Data aproximada conforme prática
+      recente; atualize com a data oficial assim que publicada.
+    base_legal: "CF art. 165 §1º; ADCT art. 35 §2º I"
+    fonte: "https://www.gov.br/planejamento/pt-br/assuntos/plano-plurianual"
+    data: "2026-04-30"
+    lembretes: ["-P7D", "-P1D"]
+    categoria: "Ciclo Orçamentário"
+
+  - slug: envio-pldo-ppa-2026
+    summary: "Envio do PLDO 2027 (com diretrizes do PPA 2028-2031)"
+    description: |
+      PLDO do exercício de 2027, que deverá conter as diretrizes para a
+      elaboração do novo PPA 2028-2031 e da LOA 2028.
+    base_legal: "CF art. 165 §§ 1º e 2º"
+    fonte: "https://www.gov.br/planejamento/pt-br/assuntos/plano-plurianual"
+    data: "2026-08-31"
+    lembretes: ["-P15D", "-P7D", "-P1D"]
+    categoria: "Ciclo Orçamentário"

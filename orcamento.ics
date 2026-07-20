@@ -1,0 +1,1555 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//wramalho//calendario-legislativo-br//PT-BR
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Ciclo Orçamentário Brasileiro
+X-WR-TIMEZONE:America/Saopaulo
+BEGIN:VEVENT
+SUMMARY:Prazo: Envio do PLDO ao Congresso
+DTSTART:20260331
+DTSTAMP:20260720T235005Z
+UID:orcamento-br:envio-pldo:2026-03-31@wramalho.github.io
+CATEGORIES:Ciclo Orçamentário
+DESCRIPTION:Prazo final para o Presidente da República encaminhar o Proje
+ to de Lei\nde Diretrizes Orçamentárias (PLDO) ao Congresso Nacional.\n\n
+ Base legal: CF art. 165 §2º\nFonte: https://www.planalto.gov.br/ccivil_0
+ 3/constituicao/constituicao.htm
+ORGANIZER:MAILTO:noreply@wramalho.github.io
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Prazo: Envio do PLDO ao Congresso
+TRIGGER:-P15D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Prazo: Envio do PLDO ao Congresso
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Prazo: Envio do PLDO ao Congresso
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Prazo: Reabertura de créditos adicionais
+DTSTART:20260630
+DTSTAMP:20260720T235005Z
+UID:orcamento-br:reabertura-creditos-adicionais:2026-06-30@wramalho.github
+ .io
+CATEGORIES:Ciclo Orçamentário
+DESCRIPTION:Limite para reabertura\, no exercício\, dos créditos adicion
+ ais\nabertos nos últimos quatro meses do exercício anterior.\n\nBase leg
+ al: ADCT art. 35 §2º II\; LRF art. 17 §7º\nFonte: https://www.planalto
+ .gov.br/ccivil_03/constituicao/constituicao.htm
+ORGANIZER:MAILTO:noreply@wramalho.github.io
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Prazo: Reabertura de créditos adicionais
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Prazo: Reabertura de créditos adicionais
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Prazo: Envio do PLN/LOA ao Congresso
+DTSTART:20260831
+DTSTAMP:20260720T235005Z
+UID:orcamento-br:envio-pln-loa:2026-08-31@wramalho.github.io
+CATEGORIES:Ciclo Orçamentário
+DESCRIPTION:Prazo final para o Presidente da República encaminhar o Proje
+ to de\nLei Orçamentária Anual (LOA / PLN) ao Congresso Nacional.\n\nBase
+  legal: CF art. 165 §5º\; ADCT art. 35 §2º III\nFonte: https://www.pla
+ nalto.gov.br/ccivil_03/constituicao/constituicao.htm
+ORGANIZER:MAILTO:noreply@wramalho.github.io
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Prazo: Envio do PLN/LOA ao Congresso
+TRIGGER:-P15D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Prazo: Envio do PLN/LOA ao Congresso
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Prazo: Envio do PLN/LOA ao Congresso
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Prazo: Sanção/Veto da LOA (30 dias após envio)
+DTSTART:20260930
+DTSTAMP:20260720T235005Z
+UID:orcamento-br:sancao-loa:2026-09-30@wramalho.github.io
+CATEGORIES:Ciclo Orçamentário
+DESCRIPTION:Prazo de 30 dias contados do recebimento do projeto de lei par
+ a\nsanção ou veto presidencial (aplica-se à LOA após aprovação pelo\
+ nCongresso). Data derivada automaticamente.\n\nBase legal: CF art. 66\nFon
+ te: https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm
+ORGANIZER:MAILTO:noreply@wramalho.github.io
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Prazo: Sanção/Veto da LOA (30 dias após envio)
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Prazo: Sanção/Veto da LOA (30 dias após envio)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Prazo: Apreciação de veto pela CN (30 dias)
+DTSTART:20261030
+DTSTAMP:20260720T235005Z
+UID:orcamento-br:apreciacao-veto:2026-10-30@wramalho.github.io
+CATEGORIES:Ciclo Orçamentário
+DESCRIPTION:Sessão conjunta do Congresso Nacional para apreciar o veto pr
+ esidencial\nem até 30 dias (sustação do veto). Data derivada automatica
+ mente.\n\nBase legal: CF art. 66 §6º\nFonte: https://www.planalto.gov.br
+ /ccivil_03/constituicao/constituicao.htm
+ORGANIZER:MAILTO:noreply@wramalho.github.io
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Prazo: Apreciação de veto pela CN (30 dias)
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Prazo: Apreciação de veto pela CN (30 dias)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Prazo: Cronograma mensal de desvinculação (15 dias após sançã
+ o)
+DTSTART:20261015
+DTSTAMP:20260720T235005Z
+UID:orcamento-br:cronograma-desvinc:2026-10-15@wramalho.github.io
+CATEGORIES:Ciclo Orçamentário
+DESCRIPTION:Até o 15º dia após a sanção da LOA\, o Poder Executivo pu
+ blicará o\ncronograma mensal de desembolso e desvinculação de dotaçõe
+ s.\n\nBase legal: LRF art. 8º\nFonte: https://www.planalto.gov.br/ccivil_
+ 03/leis/lcp101.htm
+ORGANIZER:MAILTO:noreply@wramalho.github.io
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Prazo: Cronograma mensal de desvinculação (15 dias após san
+ ção)
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Início da Sessão Legislativa Ordinária
+DTSTART:20260202
+DTSTAMP:20260720T235005Z
+UID:orcamento-br:inicio-sessao-legislativa:2026-02-02@wramalho.github.io
+CATEGORIES:Calendário Legislativo
+DESCRIPTION:A sessão legislativa ordinária inicia-se em 2 de fevereiro e
+  prolonga-se\naté 22 de dezembro\, com recesso de 23 de dezembro a 2 de f
+ evereiro.\n\nBase legal: CF art. 57\nFonte: https://www.planalto.gov.br/cc
+ ivil_03/constituicao/constituicao.htm
+ORGANIZER:MAILTO:noreply@wramalho.github.io
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Início da Sessão Legislativa Ordinária
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Fim da Sessão Legislativa Ordinária
+DTSTART:20261222
+DTSTAMP:20260720T235005Z
+UID:orcamento-br:fim-sessao-legislativa:2026-12-22@wramalho.github.io
+CATEGORIES:Calendário Legislativo
+DESCRIPTION:A sessão legislativa ordinária encerra-se em 22 de dezembro\
+ , com início\ndo recesso parlamentar em 23 de dezembro.\n\nBase legal: CF
+  art. 57\nFonte: https://www.planalto.gov.br/ccivil_03/constituicao/consti
+ tuicao.htm
+ORGANIZER:MAILTO:noreply@wramalho.github.io
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fim da Sessão Legislativa Ordinária
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Prazo: Relatório de Avaliação do Orçamento (RAO bimestral)
+DTSTART:20260330
+DTSTAMP:20260720T235005Z
+UID:orcamento-br:rao-bimestral:2026-03-30@wramalho.github.io
+CATEGORIES:Fiscal - LRF
+DESCRIPTION:Até 30 dias após o encerramento de cada bimestre\, o Poder E
+ xecutivo\nemitirá relatório de avaliação do cumprimento das metas fisc
+ ais.\n\nBase legal: LRF art. 113\nFonte: https://www.planalto.gov.br/ccivi
+ l_03/leis/lcp101.htm
+ORGANIZER:MAILTO:noreply@wramalho.github.io
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Prazo: Relatório de Avaliação do Orçamento (RAO bimestral)
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Prazo: Relatório de Avaliação do Orçamento (RAO bimestral)
+DTSTART:20260601
+DTSTAMP:20260720T235005Z
+UID:orcamento-br:rao-bimestral:2026-06-01@wramalho.github.io
+CATEGORIES:Fiscal - LRF
+DESCRIPTION:Até 30 dias após o encerramento de cada bimestre\, o Poder E
+ xecutivo\nemitirá relatório de avaliação do cumprimento das metas fisc
+ ais.\n\nBase legal: LRF art. 113\nFonte: https://www.planalto.gov.br/ccivi
+ l_03/leis/lcp101.htm
+ORGANIZER:MAILTO:noreply@wramalho.github.io
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Prazo: Relatório de Avaliação do Orçamento (RAO bimestral)
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Prazo: Relatório de Avaliação do Orçamento (RAO bimestral)
+DTSTART:20260730
+DTSTAMP:20260720T235005Z
+UID:orcamento-br:rao-bimestral:2026-07-30@wramalho.github.io
+CATEGORIES:Fiscal - LRF
+DESCRIPTION:Até 30 dias após o encerramento de cada bimestre\, o Poder E
+ xecutivo\nemitirá relatório de avaliação do cumprimento das metas fisc
+ ais.\n\nBase legal: LRF art. 113\nFonte: https://www.planalto.gov.br/ccivi
+ l_03/leis/lcp101.htm
+ORGANIZER:MAILTO:noreply@wramalho.github.io
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Prazo: Relatório de Avaliação do Orçamento (RAO bimestral)
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Prazo: Relatório de Avaliação do Orçamento (RAO bimestral)
+DTSTART:20260930
+DTSTAMP:20260720T235005Z
+UID:orcamento-br:rao-bimestral:2026-09-30@wramalho.github.io
+CATEGORIES:Fiscal - LRF
+DESCRIPTION:Até 30 dias após o encerramento de cada bimestre\, o Poder E
+ xecutivo\nemitirá relatório de avaliação do cumprimento das metas fisc
+ ais.\n\nBase legal: LRF art. 113\nFonte: https://www.planalto.gov.br/ccivi
+ l_03/leis/lcp101.htm
+ORGANIZER:MAILTO:noreply@wramalho.github.io
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Prazo: Relatório de Avaliação do Orçamento (RAO bimestral)
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Prazo: Relatório de Avaliação do Orçamento (RAO bimestral)
+DTSTART:20261130
+DTSTAMP:20260720T235005Z
+UID:orcamento-br:rao-bimestral:2026-11-30@wramalho.github.io
+CATEGORIES:Fiscal - LRF
+DESCRIPTION:Até 30 dias após o encerramento de cada bimestre\, o Poder E
+ xecutivo\nemitirá relatório de avaliação do cumprimento das metas fisc
+ ais.\n\nBase legal: LRF art. 113\nFonte: https://www.planalto.gov.br/ccivi
+ l_03/leis/lcp101.htm
+ORGANIZER:MAILTO:noreply@wramalho.github.io
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Prazo: Relatório de Avaliação do Orçamento (RAO bimestral)
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Prazo: Relatório de Avaliação do Orçamento (RAO bimestral)
+DTSTART:20270201
+DTSTAMP:20260720T235005Z
+UID:orcamento-br:rao-bimestral:2027-02-01@wramalho.github.io
+CATEGORIES:Fiscal - LRF
+DESCRIPTION:Até 30 dias após o encerramento de cada bimestre\, o Poder E
+ xecutivo\nemitirá relatório de avaliação do cumprimento das metas fisc
+ ais.\n\nBase legal: LRF art. 113\nFonte: https://www.planalto.gov.br/ccivi
+ l_03/leis/lcp101.htm
+ORGANIZER:MAILTO:noreply@wramalho.github.io
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Prazo: Relatório de Avaliação do Orçamento (RAO bimestral)
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Prazo: Relatório de Gestão Fiscal (RGF quadrimestral)
+DTSTART:20260601
+DTSTAMP:20260720T235005Z
+UID:orcamento-br:rgf-quadrimestral:2026-06-01@wramalho.github.io
+CATEGORIES:Fiscal - LRF
+DESCRIPTION:Até 30 dias após o encerramento de cada quadrimestre\, o Pre
+ sidente da\nRepública\, os Governadores e os Prefeitos publicarão o Rela
+ tório de\nGestão Fiscal (RGF).\n\nBase legal: LRF art. 55\nFonte: https:
+ //www.planalto.gov.br/ccivil_03/leis/lcp101.htm
+ORGANIZER:MAILTO:noreply@wramalho.github.io
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Prazo: Relatório de Gestão Fiscal (RGF quadrimestral)
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Prazo: Relatório de Gestão Fiscal (RGF quadrimestral)
+DTSTART:20260930
+DTSTAMP:20260720T235005Z
+UID:orcamento-br:rgf-quadrimestral:2026-09-30@wramalho.github.io
+CATEGORIES:Fiscal - LRF
+DESCRIPTION:Até 30 dias após o encerramento de cada quadrimestre\, o Pre
+ sidente da\nRepública\, os Governadores e os Prefeitos publicarão o Rela
+ tório de\nGestão Fiscal (RGF).\n\nBase legal: LRF art. 55\nFonte: https:
+ //www.planalto.gov.br/ccivil_03/leis/lcp101.htm
+ORGANIZER:MAILTO:noreply@wramalho.github.io
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Prazo: Relatório de Gestão Fiscal (RGF quadrimestral)
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Prazo: Relatório de Gestão Fiscal (RGF quadrimestral)
+DTSTART:20270201
+DTSTAMP:20260720T235005Z
+UID:orcamento-br:rgf-quadrimestral:2027-02-01@wramalho.github.io
+CATEGORIES:Fiscal - LRF
+DESCRIPTION:Até 30 dias após o encerramento de cada quadrimestre\, o Pre
+ sidente da\nRepública\, os Governadores e os Prefeitos publicarão o Rela
+ tório de\nGestão Fiscal (RGF).\n\nBase legal: LRF art. 55\nFonte: https:
+ //www.planalto.gov.br/ccivil_03/leis/lcp101.htm
+ORGANIZER:MAILTO:noreply@wramalho.github.io
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Prazo: Relatório de Gestão Fiscal (RGF quadrimestral)
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Envio da Mensagem de Alteração do PPA 2025-2028
+DTSTART:20260430
+DTSTAMP:20260720T235005Z
+UID:orcamento-br:mensagem-ppa-2026:2026-04-30@wramalho.github.io
+CATEGORIES:Ciclo Orçamentário
+DESCRIPTION:Mensagem presidencial propondo alteração do Plano Plurianual
+  vigente\npara adequação ao novo mandato. Data aproximada conforme prát
+ ica\nrecente\; atualize com a data oficial assim que publicada.\n\nBase le
+ gal: CF art. 165 §1º\; ADCT art. 35 §2º I\nFonte: https://www.gov.br/p
+ lanejamento/pt-br/assuntos/plano-plurianual
+ORGANIZER:MAILTO:noreply@wramalho.github.io
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Envio da Mensagem de Alteração do PPA 2025-2028
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Envio da Mensagem de Alteração do PPA 2025-2028
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Envio do PLDO 2027 (com diretrizes do PPA 2028-2031)
+DTSTART:20260831
+DTSTAMP:20260720T235005Z
+UID:orcamento-br:envio-pldo-ppa-2026:2026-08-31@wramalho.github.io
+CATEGORIES:Ciclo Orçamentário
+DESCRIPTION:PLDO do exercício de 2027\, que deverá conter as diretrizes 
+ para a\nelaboração do novo PPA 2028-2031 e da LOA 2028.\n\nBase legal: C
+ F art. 165 §§ 1º e 2º\nFonte: https://www.gov.br/planejamento/pt-br/as
+ suntos/plano-plurianual
+ORGANIZER:MAILTO:noreply@wramalho.github.io
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Envio do PLDO 2027 (com diretrizes do PPA 2028-2031)
+TRIGGER:-P15D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Envio do PLDO 2027 (com diretrizes do PPA 2028-2031)
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Envio do PLDO 2027 (com diretrizes do PPA 2028-2031)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Recesso Parlamentar (dez–fev)
+DTSTART:20261223
+DTEND:20270202
+DTSTAMP:20260720T235005Z
+UID:orcamento-br:recesso-parlamentar-dez-fev-2026:2026-12-23@wramalho.gith
+ ub.io
+CATEGORIES:Recesso
+DESCRIPTION:Recesso parlamentar do Congresso Nacional de 23 de dezembro a 
+ 2 de\nfevereiro (CF art. 57 §4º). Evento _busy_ de dia inteiro.\n\nBase 
+ legal: CF art. 57 §4º\nFonte: https://www.planalto.gov.br/ccivil_03/cons
+ tituicao/constituicao.htm
+ORGANIZER:MAILTO:noreply@wramalho.github.io
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Recesso Parlamentar (julho)
+DTSTART:20260701
+DTEND:20260801
+DTSTAMP:20260720T235005Z
+UID:orcamento-br:recesso-parlamentar-julho-2026:2026-07-01@wramalho.github
+ .io
+CATEGORIES:Recesso
+DESCRIPTION:Recesso parlamentar do Congresso Nacional de 1º a 31 de julho
+ \n(CF art. 57 §4º). Evento _busy_ de dia inteiro.\n\nBase legal: CF art.
+  57 §4º\nFonte: https://www.planalto.gov.br/ccivil_03/constituicao/const
+ ituicao.htm
+ORGANIZER:MAILTO:noreply@wramalho.github.io
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Prazo: Envio do PLDO ao Congresso
+DTSTART:20270331
+DTSTAMP:20260720T235005Z
+UID:orcamento-br:envio-pldo:2027-03-31@wramalho.github.io
+CATEGORIES:Ciclo Orçamentário
+DESCRIPTION:Prazo final para o Presidente da República encaminhar o Proje
+ to de Lei\nde Diretrizes Orçamentárias (PLDO) ao Congresso Nacional.\n\n
+ Base legal: CF art. 165 §2º\nFonte: https://www.planalto.gov.br/ccivil_0
+ 3/constituicao/constituicao.htm
+ORGANIZER:MAILTO:noreply@wramalho.github.io
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Prazo: Envio do PLDO ao Congresso
+TRIGGER:-P15D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Prazo: Envio do PLDO ao Congresso
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Prazo: Envio do PLDO ao Congresso
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Prazo: Reabertura de créditos adicionais
+DTSTART:20270630
+DTSTAMP:20260720T235005Z
+UID:orcamento-br:reabertura-creditos-adicionais:2027-06-30@wramalho.github
+ .io
+CATEGORIES:Ciclo Orçamentário
+DESCRIPTION:Limite para reabertura\, no exercício\, dos créditos adicion
+ ais\nabertos nos últimos quatro meses do exercício anterior.\n\nBase leg
+ al: ADCT art. 35 §2º II\; LRF art. 17 §7º\nFonte: https://www.planalto
+ .gov.br/ccivil_03/constituicao/constituicao.htm
+ORGANIZER:MAILTO:noreply@wramalho.github.io
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Prazo: Reabertura de créditos adicionais
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Prazo: Reabertura de créditos adicionais
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Prazo: Envio do PLN/LOA ao Congresso
+DTSTART:20270831
+DTSTAMP:20260720T235005Z
+UID:orcamento-br:envio-pln-loa:2027-08-31@wramalho.github.io
+CATEGORIES:Ciclo Orçamentário
+DESCRIPTION:Prazo final para o Presidente da República encaminhar o Proje
+ to de\nLei Orçamentária Anual (LOA / PLN) ao Congresso Nacional.\n\nBase
+  legal: CF art. 165 §5º\; ADCT art. 35 §2º III\nFonte: https://www.pla
+ nalto.gov.br/ccivil_03/constituicao/constituicao.htm
+ORGANIZER:MAILTO:noreply@wramalho.github.io
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Prazo: Envio do PLN/LOA ao Congresso
+TRIGGER:-P15D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Prazo: Envio do PLN/LOA ao Congresso
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Prazo: Envio do PLN/LOA ao Congresso
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Prazo: Sanção/Veto da LOA (30 dias após envio)
+DTSTART:20270930
+DTSTAMP:20260720T235005Z
+UID:orcamento-br:sancao-loa:2027-09-30@wramalho.github.io
+CATEGORIES:Ciclo Orçamentário
+DESCRIPTION:Prazo de 30 dias contados do recebimento do projeto de lei par
+ a\nsanção ou veto presidencial (aplica-se à LOA após aprovação pelo\
+ nCongresso). Data derivada automaticamente.\n\nBase legal: CF art. 66\nFon
+ te: https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm
+ORGANIZER:MAILTO:noreply@wramalho.github.io
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Prazo: Sanção/Veto da LOA (30 dias após envio)
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Prazo: Sanção/Veto da LOA (30 dias após envio)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Prazo: Apreciação de veto pela CN (30 dias)
+DTSTART:20271030
+DTSTAMP:20260720T235005Z
+UID:orcamento-br:apreciacao-veto:2027-10-30@wramalho.github.io
+CATEGORIES:Ciclo Orçamentário
+DESCRIPTION:Sessão conjunta do Congresso Nacional para apreciar o veto pr
+ esidencial\nem até 30 dias (sustação do veto). Data derivada automatica
+ mente.\n\nBase legal: CF art. 66 §6º\nFonte: https://www.planalto.gov.br
+ /ccivil_03/constituicao/constituicao.htm
+ORGANIZER:MAILTO:noreply@wramalho.github.io
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Prazo: Apreciação de veto pela CN (30 dias)
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Prazo: Apreciação de veto pela CN (30 dias)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Prazo: Cronograma mensal de desvinculação (15 dias após sançã
+ o)
+DTSTART:20271015
+DTSTAMP:20260720T235005Z
+UID:orcamento-br:cronograma-desvinc:2027-10-15@wramalho.github.io
+CATEGORIES:Ciclo Orçamentário
+DESCRIPTION:Até o 15º dia após a sanção da LOA\, o Poder Executivo pu
+ blicará o\ncronograma mensal de desembolso e desvinculação de dotaçõe
+ s.\n\nBase legal: LRF art. 8º\nFonte: https://www.planalto.gov.br/ccivil_
+ 03/leis/lcp101.htm
+ORGANIZER:MAILTO:noreply@wramalho.github.io
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Prazo: Cronograma mensal de desvinculação (15 dias após san
+ ção)
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Início da Sessão Legislativa Ordinária
+DTSTART:20270202
+DTSTAMP:20260720T235005Z
+UID:orcamento-br:inicio-sessao-legislativa:2027-02-02@wramalho.github.io
+CATEGORIES:Calendário Legislativo
+DESCRIPTION:A sessão legislativa ordinária inicia-se em 2 de fevereiro e
+  prolonga-se\naté 22 de dezembro\, com recesso de 23 de dezembro a 2 de f
+ evereiro.\n\nBase legal: CF art. 57\nFonte: https://www.planalto.gov.br/cc
+ ivil_03/constituicao/constituicao.htm
+ORGANIZER:MAILTO:noreply@wramalho.github.io
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Início da Sessão Legislativa Ordinária
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Fim da Sessão Legislativa Ordinária
+DTSTART:20271222
+DTSTAMP:20260720T235005Z
+UID:orcamento-br:fim-sessao-legislativa:2027-12-22@wramalho.github.io
+CATEGORIES:Calendário Legislativo
+DESCRIPTION:A sessão legislativa ordinária encerra-se em 22 de dezembro\
+ , com início\ndo recesso parlamentar em 23 de dezembro.\n\nBase legal: CF
+  art. 57\nFonte: https://www.planalto.gov.br/ccivil_03/constituicao/consti
+ tuicao.htm
+ORGANIZER:MAILTO:noreply@wramalho.github.io
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fim da Sessão Legislativa Ordinária
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Prazo: Relatório de Avaliação do Orçamento (RAO bimestral)
+DTSTART:20270330
+DTSTAMP:20260720T235005Z
+UID:orcamento-br:rao-bimestral:2027-03-30@wramalho.github.io
+CATEGORIES:Fiscal - LRF
+DESCRIPTION:Até 30 dias após o encerramento de cada bimestre\, o Poder E
+ xecutivo\nemitirá relatório de avaliação do cumprimento das metas fisc
+ ais.\n\nBase legal: LRF art. 113\nFonte: https://www.planalto.gov.br/ccivi
+ l_03/leis/lcp101.htm
+ORGANIZER:MAILTO:noreply@wramalho.github.io
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Prazo: Relatório de Avaliação do Orçamento (RAO bimestral)
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Prazo: Relatório de Avaliação do Orçamento (RAO bimestral)
+DTSTART:20270531
+DTSTAMP:20260720T235005Z
+UID:orcamento-br:rao-bimestral:2027-05-31@wramalho.github.io
+CATEGORIES:Fiscal - LRF
+DESCRIPTION:Até 30 dias após o encerramento de cada bimestre\, o Poder E
+ xecutivo\nemitirá relatório de avaliação do cumprimento das metas fisc
+ ais.\n\nBase legal: LRF art. 113\nFonte: https://www.planalto.gov.br/ccivi
+ l_03/leis/lcp101.htm
+ORGANIZER:MAILTO:noreply@wramalho.github.io
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Prazo: Relatório de Avaliação do Orçamento (RAO bimestral)
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Prazo: Relatório de Avaliação do Orçamento (RAO bimestral)
+DTSTART:20270730
+DTSTAMP:20260720T235005Z
+UID:orcamento-br:rao-bimestral:2027-07-30@wramalho.github.io
+CATEGORIES:Fiscal - LRF
+DESCRIPTION:Até 30 dias após o encerramento de cada bimestre\, o Poder E
+ xecutivo\nemitirá relatório de avaliação do cumprimento das metas fisc
+ ais.\n\nBase legal: LRF art. 113\nFonte: https://www.planalto.gov.br/ccivi
+ l_03/leis/lcp101.htm
+ORGANIZER:MAILTO:noreply@wramalho.github.io
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Prazo: Relatório de Avaliação do Orçamento (RAO bimestral)
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Prazo: Relatório de Avaliação do Orçamento (RAO bimestral)
+DTSTART:20270930
+DTSTAMP:20260720T235005Z
+UID:orcamento-br:rao-bimestral:2027-09-30@wramalho.github.io
+CATEGORIES:Fiscal - LRF
+DESCRIPTION:Até 30 dias após o encerramento de cada bimestre\, o Poder E
+ xecutivo\nemitirá relatório de avaliação do cumprimento das metas fisc
+ ais.\n\nBase legal: LRF art. 113\nFonte: https://www.planalto.gov.br/ccivi
+ l_03/leis/lcp101.htm
+ORGANIZER:MAILTO:noreply@wramalho.github.io
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Prazo: Relatório de Avaliação do Orçamento (RAO bimestral)
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Prazo: Relatório de Avaliação do Orçamento (RAO bimestral)
+DTSTART:20271130
+DTSTAMP:20260720T235005Z
+UID:orcamento-br:rao-bimestral:2027-11-30@wramalho.github.io
+CATEGORIES:Fiscal - LRF
+DESCRIPTION:Até 30 dias após o encerramento de cada bimestre\, o Poder E
+ xecutivo\nemitirá relatório de avaliação do cumprimento das metas fisc
+ ais.\n\nBase legal: LRF art. 113\nFonte: https://www.planalto.gov.br/ccivi
+ l_03/leis/lcp101.htm
+ORGANIZER:MAILTO:noreply@wramalho.github.io
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Prazo: Relatório de Avaliação do Orçamento (RAO bimestral)
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Prazo: Relatório de Avaliação do Orçamento (RAO bimestral)
+DTSTART:20280131
+DTSTAMP:20260720T235005Z
+UID:orcamento-br:rao-bimestral:2028-01-31@wramalho.github.io
+CATEGORIES:Fiscal - LRF
+DESCRIPTION:Até 30 dias após o encerramento de cada bimestre\, o Poder E
+ xecutivo\nemitirá relatório de avaliação do cumprimento das metas fisc
+ ais.\n\nBase legal: LRF art. 113\nFonte: https://www.planalto.gov.br/ccivi
+ l_03/leis/lcp101.htm
+ORGANIZER:MAILTO:noreply@wramalho.github.io
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Prazo: Relatório de Avaliação do Orçamento (RAO bimestral)
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Prazo: Relatório de Gestão Fiscal (RGF quadrimestral)
+DTSTART:20270531
+DTSTAMP:20260720T235005Z
+UID:orcamento-br:rgf-quadrimestral:2027-05-31@wramalho.github.io
+CATEGORIES:Fiscal - LRF
+DESCRIPTION:Até 30 dias após o encerramento de cada quadrimestre\, o Pre
+ sidente da\nRepública\, os Governadores e os Prefeitos publicarão o Rela
+ tório de\nGestão Fiscal (RGF).\n\nBase legal: LRF art. 55\nFonte: https:
+ //www.planalto.gov.br/ccivil_03/leis/lcp101.htm
+ORGANIZER:MAILTO:noreply@wramalho.github.io
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Prazo: Relatório de Gestão Fiscal (RGF quadrimestral)
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Prazo: Relatório de Gestão Fiscal (RGF quadrimestral)
+DTSTART:20270930
+DTSTAMP:20260720T235005Z
+UID:orcamento-br:rgf-quadrimestral:2027-09-30@wramalho.github.io
+CATEGORIES:Fiscal - LRF
+DESCRIPTION:Até 30 dias após o encerramento de cada quadrimestre\, o Pre
+ sidente da\nRepública\, os Governadores e os Prefeitos publicarão o Rela
+ tório de\nGestão Fiscal (RGF).\n\nBase legal: LRF art. 55\nFonte: https:
+ //www.planalto.gov.br/ccivil_03/leis/lcp101.htm
+ORGANIZER:MAILTO:noreply@wramalho.github.io
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Prazo: Relatório de Gestão Fiscal (RGF quadrimestral)
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Prazo: Relatório de Gestão Fiscal (RGF quadrimestral)
+DTSTART:20280131
+DTSTAMP:20260720T235005Z
+UID:orcamento-br:rgf-quadrimestral:2028-01-31@wramalho.github.io
+CATEGORIES:Fiscal - LRF
+DESCRIPTION:Até 30 dias após o encerramento de cada quadrimestre\, o Pre
+ sidente da\nRepública\, os Governadores e os Prefeitos publicarão o Rela
+ tório de\nGestão Fiscal (RGF).\n\nBase legal: LRF art. 55\nFonte: https:
+ //www.planalto.gov.br/ccivil_03/leis/lcp101.htm
+ORGANIZER:MAILTO:noreply@wramalho.github.io
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Prazo: Relatório de Gestão Fiscal (RGF quadrimestral)
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Recesso Parlamentar (dez–fev)
+DTSTART:20271223
+DTEND:20280202
+DTSTAMP:20260720T235005Z
+UID:orcamento-br:recesso-parlamentar-dez-fev-2027:2027-12-23@wramalho.gith
+ ub.io
+CATEGORIES:Recesso
+DESCRIPTION:Recesso parlamentar do Congresso Nacional de 23 de dezembro a 
+ 2 de\nfevereiro (CF art. 57 §4º). Evento _busy_ de dia inteiro.\n\nBase 
+ legal: CF art. 57 §4º\nFonte: https://www.planalto.gov.br/ccivil_03/cons
+ tituicao/constituicao.htm
+ORGANIZER:MAILTO:noreply@wramalho.github.io
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Recesso Parlamentar (julho)
+DTSTART:20270701
+DTEND:20270801
+DTSTAMP:20260720T235005Z
+UID:orcamento-br:recesso-parlamentar-julho-2027:2027-07-01@wramalho.github
+ .io
+CATEGORIES:Recesso
+DESCRIPTION:Recesso parlamentar do Congresso Nacional de 1º a 31 de julho
+ \n(CF art. 57 §4º). Evento _busy_ de dia inteiro.\n\nBase legal: CF art.
+  57 §4º\nFonte: https://www.planalto.gov.br/ccivil_03/constituicao/const
+ ituicao.htm
+ORGANIZER:MAILTO:noreply@wramalho.github.io
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Prazo: Envio do PLDO ao Congresso
+DTSTART:20280331
+DTSTAMP:20260720T235005Z
+UID:orcamento-br:envio-pldo:2028-03-31@wramalho.github.io
+CATEGORIES:Ciclo Orçamentário
+DESCRIPTION:Prazo final para o Presidente da República encaminhar o Proje
+ to de Lei\nde Diretrizes Orçamentárias (PLDO) ao Congresso Nacional.\n\n
+ Base legal: CF art. 165 §2º\nFonte: https://www.planalto.gov.br/ccivil_0
+ 3/constituicao/constituicao.htm
+ORGANIZER:MAILTO:noreply@wramalho.github.io
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Prazo: Envio do PLDO ao Congresso
+TRIGGER:-P15D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Prazo: Envio do PLDO ao Congresso
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Prazo: Envio do PLDO ao Congresso
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Prazo: Reabertura de créditos adicionais
+DTSTART:20280630
+DTSTAMP:20260720T235005Z
+UID:orcamento-br:reabertura-creditos-adicionais:2028-06-30@wramalho.github
+ .io
+CATEGORIES:Ciclo Orçamentário
+DESCRIPTION:Limite para reabertura\, no exercício\, dos créditos adicion
+ ais\nabertos nos últimos quatro meses do exercício anterior.\n\nBase leg
+ al: ADCT art. 35 §2º II\; LRF art. 17 §7º\nFonte: https://www.planalto
+ .gov.br/ccivil_03/constituicao/constituicao.htm
+ORGANIZER:MAILTO:noreply@wramalho.github.io
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Prazo: Reabertura de créditos adicionais
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Prazo: Reabertura de créditos adicionais
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Prazo: Envio do PLN/LOA ao Congresso
+DTSTART:20280831
+DTSTAMP:20260720T235005Z
+UID:orcamento-br:envio-pln-loa:2028-08-31@wramalho.github.io
+CATEGORIES:Ciclo Orçamentário
+DESCRIPTION:Prazo final para o Presidente da República encaminhar o Proje
+ to de\nLei Orçamentária Anual (LOA / PLN) ao Congresso Nacional.\n\nBase
+  legal: CF art. 165 §5º\; ADCT art. 35 §2º III\nFonte: https://www.pla
+ nalto.gov.br/ccivil_03/constituicao/constituicao.htm
+ORGANIZER:MAILTO:noreply@wramalho.github.io
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Prazo: Envio do PLN/LOA ao Congresso
+TRIGGER:-P15D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Prazo: Envio do PLN/LOA ao Congresso
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Prazo: Envio do PLN/LOA ao Congresso
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Prazo: Sanção/Veto da LOA (30 dias após envio)
+DTSTART:20280930
+DTSTAMP:20260720T235005Z
+UID:orcamento-br:sancao-loa:2028-09-30@wramalho.github.io
+CATEGORIES:Ciclo Orçamentário
+DESCRIPTION:Prazo de 30 dias contados do recebimento do projeto de lei par
+ a\nsanção ou veto presidencial (aplica-se à LOA após aprovação pelo\
+ nCongresso). Data derivada automaticamente.\n\nBase legal: CF art. 66\nFon
+ te: https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm
+ORGANIZER:MAILTO:noreply@wramalho.github.io
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Prazo: Sanção/Veto da LOA (30 dias após envio)
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Prazo: Sanção/Veto da LOA (30 dias após envio)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Prazo: Apreciação de veto pela CN (30 dias)
+DTSTART:20281030
+DTSTAMP:20260720T235005Z
+UID:orcamento-br:apreciacao-veto:2028-10-30@wramalho.github.io
+CATEGORIES:Ciclo Orçamentário
+DESCRIPTION:Sessão conjunta do Congresso Nacional para apreciar o veto pr
+ esidencial\nem até 30 dias (sustação do veto). Data derivada automatica
+ mente.\n\nBase legal: CF art. 66 §6º\nFonte: https://www.planalto.gov.br
+ /ccivil_03/constituicao/constituicao.htm
+ORGANIZER:MAILTO:noreply@wramalho.github.io
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Prazo: Apreciação de veto pela CN (30 dias)
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Prazo: Apreciação de veto pela CN (30 dias)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Prazo: Cronograma mensal de desvinculação (15 dias após sançã
+ o)
+DTSTART:20281015
+DTSTAMP:20260720T235005Z
+UID:orcamento-br:cronograma-desvinc:2028-10-15@wramalho.github.io
+CATEGORIES:Ciclo Orçamentário
+DESCRIPTION:Até o 15º dia após a sanção da LOA\, o Poder Executivo pu
+ blicará o\ncronograma mensal de desembolso e desvinculação de dotaçõe
+ s.\n\nBase legal: LRF art. 8º\nFonte: https://www.planalto.gov.br/ccivil_
+ 03/leis/lcp101.htm
+ORGANIZER:MAILTO:noreply@wramalho.github.io
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Prazo: Cronograma mensal de desvinculação (15 dias após san
+ ção)
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Início da Sessão Legislativa Ordinária
+DTSTART:20280202
+DTSTAMP:20260720T235005Z
+UID:orcamento-br:inicio-sessao-legislativa:2028-02-02@wramalho.github.io
+CATEGORIES:Calendário Legislativo
+DESCRIPTION:A sessão legislativa ordinária inicia-se em 2 de fevereiro e
+  prolonga-se\naté 22 de dezembro\, com recesso de 23 de dezembro a 2 de f
+ evereiro.\n\nBase legal: CF art. 57\nFonte: https://www.planalto.gov.br/cc
+ ivil_03/constituicao/constituicao.htm
+ORGANIZER:MAILTO:noreply@wramalho.github.io
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Início da Sessão Legislativa Ordinária
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Fim da Sessão Legislativa Ordinária
+DTSTART:20281222
+DTSTAMP:20260720T235005Z
+UID:orcamento-br:fim-sessao-legislativa:2028-12-22@wramalho.github.io
+CATEGORIES:Calendário Legislativo
+DESCRIPTION:A sessão legislativa ordinária encerra-se em 22 de dezembro\
+ , com início\ndo recesso parlamentar em 23 de dezembro.\n\nBase legal: CF
+  art. 57\nFonte: https://www.planalto.gov.br/ccivil_03/constituicao/consti
+ tuicao.htm
+ORGANIZER:MAILTO:noreply@wramalho.github.io
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fim da Sessão Legislativa Ordinária
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Prazo: Relatório de Avaliação do Orçamento (RAO bimestral)
+DTSTART:20280329
+DTSTAMP:20260720T235005Z
+UID:orcamento-br:rao-bimestral:2028-03-29@wramalho.github.io
+CATEGORIES:Fiscal - LRF
+DESCRIPTION:Até 30 dias após o encerramento de cada bimestre\, o Poder E
+ xecutivo\nemitirá relatório de avaliação do cumprimento das metas fisc
+ ais.\n\nBase legal: LRF art. 113\nFonte: https://www.planalto.gov.br/ccivi
+ l_03/leis/lcp101.htm
+ORGANIZER:MAILTO:noreply@wramalho.github.io
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Prazo: Relatório de Avaliação do Orçamento (RAO bimestral)
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Prazo: Relatório de Avaliação do Orçamento (RAO bimestral)
+DTSTART:20280530
+DTSTAMP:20260720T235005Z
+UID:orcamento-br:rao-bimestral:2028-05-30@wramalho.github.io
+CATEGORIES:Fiscal - LRF
+DESCRIPTION:Até 30 dias após o encerramento de cada bimestre\, o Poder E
+ xecutivo\nemitirá relatório de avaliação do cumprimento das metas fisc
+ ais.\n\nBase legal: LRF art. 113\nFonte: https://www.planalto.gov.br/ccivi
+ l_03/leis/lcp101.htm
+ORGANIZER:MAILTO:noreply@wramalho.github.io
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Prazo: Relatório de Avaliação do Orçamento (RAO bimestral)
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Prazo: Relatório de Avaliação do Orçamento (RAO bimestral)
+DTSTART:20280731
+DTSTAMP:20260720T235005Z
+UID:orcamento-br:rao-bimestral:2028-07-31@wramalho.github.io
+CATEGORIES:Fiscal - LRF
+DESCRIPTION:Até 30 dias após o encerramento de cada bimestre\, o Poder E
+ xecutivo\nemitirá relatório de avaliação do cumprimento das metas fisc
+ ais.\n\nBase legal: LRF art. 113\nFonte: https://www.planalto.gov.br/ccivi
+ l_03/leis/lcp101.htm
+ORGANIZER:MAILTO:noreply@wramalho.github.io
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Prazo: Relatório de Avaliação do Orçamento (RAO bimestral)
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Prazo: Relatório de Avaliação do Orçamento (RAO bimestral)
+DTSTART:20281002
+DTSTAMP:20260720T235005Z
+UID:orcamento-br:rao-bimestral:2028-10-02@wramalho.github.io
+CATEGORIES:Fiscal - LRF
+DESCRIPTION:Até 30 dias após o encerramento de cada bimestre\, o Poder E
+ xecutivo\nemitirá relatório de avaliação do cumprimento das metas fisc
+ ais.\n\nBase legal: LRF art. 113\nFonte: https://www.planalto.gov.br/ccivi
+ l_03/leis/lcp101.htm
+ORGANIZER:MAILTO:noreply@wramalho.github.io
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Prazo: Relatório de Avaliação do Orçamento (RAO bimestral)
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Prazo: Relatório de Avaliação do Orçamento (RAO bimestral)
+DTSTART:20281130
+DTSTAMP:20260720T235005Z
+UID:orcamento-br:rao-bimestral:2028-11-30@wramalho.github.io
+CATEGORIES:Fiscal - LRF
+DESCRIPTION:Até 30 dias após o encerramento de cada bimestre\, o Poder E
+ xecutivo\nemitirá relatório de avaliação do cumprimento das metas fisc
+ ais.\n\nBase legal: LRF art. 113\nFonte: https://www.planalto.gov.br/ccivi
+ l_03/leis/lcp101.htm
+ORGANIZER:MAILTO:noreply@wramalho.github.io
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Prazo: Relatório de Avaliação do Orçamento (RAO bimestral)
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Prazo: Relatório de Avaliação do Orçamento (RAO bimestral)
+DTSTART:20290130
+DTSTAMP:20260720T235005Z
+UID:orcamento-br:rao-bimestral:2029-01-30@wramalho.github.io
+CATEGORIES:Fiscal - LRF
+DESCRIPTION:Até 30 dias após o encerramento de cada bimestre\, o Poder E
+ xecutivo\nemitirá relatório de avaliação do cumprimento das metas fisc
+ ais.\n\nBase legal: LRF art. 113\nFonte: https://www.planalto.gov.br/ccivi
+ l_03/leis/lcp101.htm
+ORGANIZER:MAILTO:noreply@wramalho.github.io
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Prazo: Relatório de Avaliação do Orçamento (RAO bimestral)
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Prazo: Relatório de Gestão Fiscal (RGF quadrimestral)
+DTSTART:20280530
+DTSTAMP:20260720T235005Z
+UID:orcamento-br:rgf-quadrimestral:2028-05-30@wramalho.github.io
+CATEGORIES:Fiscal - LRF
+DESCRIPTION:Até 30 dias após o encerramento de cada quadrimestre\, o Pre
+ sidente da\nRepública\, os Governadores e os Prefeitos publicarão o Rela
+ tório de\nGestão Fiscal (RGF).\n\nBase legal: LRF art. 55\nFonte: https:
+ //www.planalto.gov.br/ccivil_03/leis/lcp101.htm
+ORGANIZER:MAILTO:noreply@wramalho.github.io
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Prazo: Relatório de Gestão Fiscal (RGF quadrimestral)
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Prazo: Relatório de Gestão Fiscal (RGF quadrimestral)
+DTSTART:20281002
+DTSTAMP:20260720T235005Z
+UID:orcamento-br:rgf-quadrimestral:2028-10-02@wramalho.github.io
+CATEGORIES:Fiscal - LRF
+DESCRIPTION:Até 30 dias após o encerramento de cada quadrimestre\, o Pre
+ sidente da\nRepública\, os Governadores e os Prefeitos publicarão o Rela
+ tório de\nGestão Fiscal (RGF).\n\nBase legal: LRF art. 55\nFonte: https:
+ //www.planalto.gov.br/ccivil_03/leis/lcp101.htm
+ORGANIZER:MAILTO:noreply@wramalho.github.io
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Prazo: Relatório de Gestão Fiscal (RGF quadrimestral)
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Prazo: Relatório de Gestão Fiscal (RGF quadrimestral)
+DTSTART:20290130
+DTSTAMP:20260720T235005Z
+UID:orcamento-br:rgf-quadrimestral:2029-01-30@wramalho.github.io
+CATEGORIES:Fiscal - LRF
+DESCRIPTION:Até 30 dias após o encerramento de cada quadrimestre\, o Pre
+ sidente da\nRepública\, os Governadores e os Prefeitos publicarão o Rela
+ tório de\nGestão Fiscal (RGF).\n\nBase legal: LRF art. 55\nFonte: https:
+ //www.planalto.gov.br/ccivil_03/leis/lcp101.htm
+ORGANIZER:MAILTO:noreply@wramalho.github.io
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Prazo: Relatório de Gestão Fiscal (RGF quadrimestral)
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Recesso Parlamentar (dez–fev)
+DTSTART:20281223
+DTEND:20290202
+DTSTAMP:20260720T235005Z
+UID:orcamento-br:recesso-parlamentar-dez-fev-2028:2028-12-23@wramalho.gith
+ ub.io
+CATEGORIES:Recesso
+DESCRIPTION:Recesso parlamentar do Congresso Nacional de 23 de dezembro a 
+ 2 de\nfevereiro (CF art. 57 §4º). Evento _busy_ de dia inteiro.\n\nBase 
+ legal: CF art. 57 §4º\nFonte: https://www.planalto.gov.br/ccivil_03/cons
+ tituicao/constituicao.htm
+ORGANIZER:MAILTO:noreply@wramalho.github.io
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Recesso Parlamentar (julho)
+DTSTART:20280701
+DTEND:20280801
+DTSTAMP:20260720T235005Z
+UID:orcamento-br:recesso-parlamentar-julho-2028:2028-07-01@wramalho.github
+ .io
+CATEGORIES:Recesso
+DESCRIPTION:Recesso parlamentar do Congresso Nacional de 1º a 31 de julho
+ \n(CF art. 57 §4º). Evento _busy_ de dia inteiro.\n\nBase legal: CF art.
+  57 §4º\nFonte: https://www.planalto.gov.br/ccivil_03/constituicao/const
+ ituicao.htm
+ORGANIZER:MAILTO:noreply@wramalho.github.io
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Prazo: Envio do PLDO ao Congresso
+DTSTART:20290402
+DTSTAMP:20260720T235005Z
+UID:orcamento-br:envio-pldo:2029-04-02@wramalho.github.io
+CATEGORIES:Ciclo Orçamentário
+DESCRIPTION:Prazo final para o Presidente da República encaminhar o Proje
+ to de Lei\nde Diretrizes Orçamentárias (PLDO) ao Congresso Nacional.\n\n
+ Base legal: CF art. 165 §2º\nFonte: https://www.planalto.gov.br/ccivil_0
+ 3/constituicao/constituicao.htm
+ORGANIZER:MAILTO:noreply@wramalho.github.io
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Prazo: Envio do PLDO ao Congresso
+TRIGGER:-P15D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Prazo: Envio do PLDO ao Congresso
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Prazo: Envio do PLDO ao Congresso
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Prazo: Reabertura de créditos adicionais
+DTSTART:20290702
+DTSTAMP:20260720T235005Z
+UID:orcamento-br:reabertura-creditos-adicionais:2029-07-02@wramalho.github
+ .io
+CATEGORIES:Ciclo Orçamentário
+DESCRIPTION:Limite para reabertura\, no exercício\, dos créditos adicion
+ ais\nabertos nos últimos quatro meses do exercício anterior.\n\nBase leg
+ al: ADCT art. 35 §2º II\; LRF art. 17 §7º\nFonte: https://www.planalto
+ .gov.br/ccivil_03/constituicao/constituicao.htm
+ORGANIZER:MAILTO:noreply@wramalho.github.io
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Prazo: Reabertura de créditos adicionais
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Prazo: Reabertura de créditos adicionais
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Prazo: Envio do PLN/LOA ao Congresso
+DTSTART:20290831
+DTSTAMP:20260720T235005Z
+UID:orcamento-br:envio-pln-loa:2029-08-31@wramalho.github.io
+CATEGORIES:Ciclo Orçamentário
+DESCRIPTION:Prazo final para o Presidente da República encaminhar o Proje
+ to de\nLei Orçamentária Anual (LOA / PLN) ao Congresso Nacional.\n\nBase
+  legal: CF art. 165 §5º\; ADCT art. 35 §2º III\nFonte: https://www.pla
+ nalto.gov.br/ccivil_03/constituicao/constituicao.htm
+ORGANIZER:MAILTO:noreply@wramalho.github.io
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Prazo: Envio do PLN/LOA ao Congresso
+TRIGGER:-P15D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Prazo: Envio do PLN/LOA ao Congresso
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Prazo: Envio do PLN/LOA ao Congresso
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Prazo: Sanção/Veto da LOA (30 dias após envio)
+DTSTART:20290930
+DTSTAMP:20260720T235005Z
+UID:orcamento-br:sancao-loa:2029-09-30@wramalho.github.io
+CATEGORIES:Ciclo Orçamentário
+DESCRIPTION:Prazo de 30 dias contados do recebimento do projeto de lei par
+ a\nsanção ou veto presidencial (aplica-se à LOA após aprovação pelo\
+ nCongresso). Data derivada automaticamente.\n\nBase legal: CF art. 66\nFon
+ te: https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm
+ORGANIZER:MAILTO:noreply@wramalho.github.io
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Prazo: Sanção/Veto da LOA (30 dias após envio)
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Prazo: Sanção/Veto da LOA (30 dias após envio)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Prazo: Apreciação de veto pela CN (30 dias)
+DTSTART:20291030
+DTSTAMP:20260720T235005Z
+UID:orcamento-br:apreciacao-veto:2029-10-30@wramalho.github.io
+CATEGORIES:Ciclo Orçamentário
+DESCRIPTION:Sessão conjunta do Congresso Nacional para apreciar o veto pr
+ esidencial\nem até 30 dias (sustação do veto). Data derivada automatica
+ mente.\n\nBase legal: CF art. 66 §6º\nFonte: https://www.planalto.gov.br
+ /ccivil_03/constituicao/constituicao.htm
+ORGANIZER:MAILTO:noreply@wramalho.github.io
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Prazo: Apreciação de veto pela CN (30 dias)
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Prazo: Apreciação de veto pela CN (30 dias)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Prazo: Cronograma mensal de desvinculação (15 dias após sançã
+ o)
+DTSTART:20291015
+DTSTAMP:20260720T235005Z
+UID:orcamento-br:cronograma-desvinc:2029-10-15@wramalho.github.io
+CATEGORIES:Ciclo Orçamentário
+DESCRIPTION:Até o 15º dia após a sanção da LOA\, o Poder Executivo pu
+ blicará o\ncronograma mensal de desembolso e desvinculação de dotaçõe
+ s.\n\nBase legal: LRF art. 8º\nFonte: https://www.planalto.gov.br/ccivil_
+ 03/leis/lcp101.htm
+ORGANIZER:MAILTO:noreply@wramalho.github.io
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Prazo: Cronograma mensal de desvinculação (15 dias após san
+ ção)
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Início da Sessão Legislativa Ordinária
+DTSTART:20290202
+DTSTAMP:20260720T235005Z
+UID:orcamento-br:inicio-sessao-legislativa:2029-02-02@wramalho.github.io
+CATEGORIES:Calendário Legislativo
+DESCRIPTION:A sessão legislativa ordinária inicia-se em 2 de fevereiro e
+  prolonga-se\naté 22 de dezembro\, com recesso de 23 de dezembro a 2 de f
+ evereiro.\n\nBase legal: CF art. 57\nFonte: https://www.planalto.gov.br/cc
+ ivil_03/constituicao/constituicao.htm
+ORGANIZER:MAILTO:noreply@wramalho.github.io
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Início da Sessão Legislativa Ordinária
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Fim da Sessão Legislativa Ordinária
+DTSTART:20291222
+DTSTAMP:20260720T235005Z
+UID:orcamento-br:fim-sessao-legislativa:2029-12-22@wramalho.github.io
+CATEGORIES:Calendário Legislativo
+DESCRIPTION:A sessão legislativa ordinária encerra-se em 22 de dezembro\
+ , com início\ndo recesso parlamentar em 23 de dezembro.\n\nBase legal: CF
+  art. 57\nFonte: https://www.planalto.gov.br/ccivil_03/constituicao/consti
+ tuicao.htm
+ORGANIZER:MAILTO:noreply@wramalho.github.io
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fim da Sessão Legislativa Ordinária
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Prazo: Relatório de Avaliação do Orçamento (RAO bimestral)
+DTSTART:20290330
+DTSTAMP:20260720T235005Z
+UID:orcamento-br:rao-bimestral:2029-03-30@wramalho.github.io
+CATEGORIES:Fiscal - LRF
+DESCRIPTION:Até 30 dias após o encerramento de cada bimestre\, o Poder E
+ xecutivo\nemitirá relatório de avaliação do cumprimento das metas fisc
+ ais.\n\nBase legal: LRF art. 113\nFonte: https://www.planalto.gov.br/ccivi
+ l_03/leis/lcp101.htm
+ORGANIZER:MAILTO:noreply@wramalho.github.io
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Prazo: Relatório de Avaliação do Orçamento (RAO bimestral)
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Prazo: Relatório de Avaliação do Orçamento (RAO bimestral)
+DTSTART:20290530
+DTSTAMP:20260720T235005Z
+UID:orcamento-br:rao-bimestral:2029-05-30@wramalho.github.io
+CATEGORIES:Fiscal - LRF
+DESCRIPTION:Até 30 dias após o encerramento de cada bimestre\, o Poder E
+ xecutivo\nemitirá relatório de avaliação do cumprimento das metas fisc
+ ais.\n\nBase legal: LRF art. 113\nFonte: https://www.planalto.gov.br/ccivi
+ l_03/leis/lcp101.htm
+ORGANIZER:MAILTO:noreply@wramalho.github.io
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Prazo: Relatório de Avaliação do Orçamento (RAO bimestral)
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Prazo: Relatório de Avaliação do Orçamento (RAO bimestral)
+DTSTART:20290730
+DTSTAMP:20260720T235005Z
+UID:orcamento-br:rao-bimestral:2029-07-30@wramalho.github.io
+CATEGORIES:Fiscal - LRF
+DESCRIPTION:Até 30 dias após o encerramento de cada bimestre\, o Poder E
+ xecutivo\nemitirá relatório de avaliação do cumprimento das metas fisc
+ ais.\n\nBase legal: LRF art. 113\nFonte: https://www.planalto.gov.br/ccivi
+ l_03/leis/lcp101.htm
+ORGANIZER:MAILTO:noreply@wramalho.github.io
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Prazo: Relatório de Avaliação do Orçamento (RAO bimestral)
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Prazo: Relatório de Avaliação do Orçamento (RAO bimestral)
+DTSTART:20291001
+DTSTAMP:20260720T235005Z
+UID:orcamento-br:rao-bimestral:2029-10-01@wramalho.github.io
+CATEGORIES:Fiscal - LRF
+DESCRIPTION:Até 30 dias após o encerramento de cada bimestre\, o Poder E
+ xecutivo\nemitirá relatório de avaliação do cumprimento das metas fisc
+ ais.\n\nBase legal: LRF art. 113\nFonte: https://www.planalto.gov.br/ccivi
+ l_03/leis/lcp101.htm
+ORGANIZER:MAILTO:noreply@wramalho.github.io
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Prazo: Relatório de Avaliação do Orçamento (RAO bimestral)
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Prazo: Relatório de Avaliação do Orçamento (RAO bimestral)
+DTSTART:20291130
+DTSTAMP:20260720T235005Z
+UID:orcamento-br:rao-bimestral:2029-11-30@wramalho.github.io
+CATEGORIES:Fiscal - LRF
+DESCRIPTION:Até 30 dias após o encerramento de cada bimestre\, o Poder E
+ xecutivo\nemitirá relatório de avaliação do cumprimento das metas fisc
+ ais.\n\nBase legal: LRF art. 113\nFonte: https://www.planalto.gov.br/ccivi
+ l_03/leis/lcp101.htm
+ORGANIZER:MAILTO:noreply@wramalho.github.io
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Prazo: Relatório de Avaliação do Orçamento (RAO bimestral)
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Prazo: Relatório de Avaliação do Orçamento (RAO bimestral)
+DTSTART:20300130
+DTSTAMP:20260720T235005Z
+UID:orcamento-br:rao-bimestral:2030-01-30@wramalho.github.io
+CATEGORIES:Fiscal - LRF
+DESCRIPTION:Até 30 dias após o encerramento de cada bimestre\, o Poder E
+ xecutivo\nemitirá relatório de avaliação do cumprimento das metas fisc
+ ais.\n\nBase legal: LRF art. 113\nFonte: https://www.planalto.gov.br/ccivi
+ l_03/leis/lcp101.htm
+ORGANIZER:MAILTO:noreply@wramalho.github.io
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Prazo: Relatório de Avaliação do Orçamento (RAO bimestral)
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Prazo: Relatório de Gestão Fiscal (RGF quadrimestral)
+DTSTART:20290530
+DTSTAMP:20260720T235005Z
+UID:orcamento-br:rgf-quadrimestral:2029-05-30@wramalho.github.io
+CATEGORIES:Fiscal - LRF
+DESCRIPTION:Até 30 dias após o encerramento de cada quadrimestre\, o Pre
+ sidente da\nRepública\, os Governadores e os Prefeitos publicarão o Rela
+ tório de\nGestão Fiscal (RGF).\n\nBase legal: LRF art. 55\nFonte: https:
+ //www.planalto.gov.br/ccivil_03/leis/lcp101.htm
+ORGANIZER:MAILTO:noreply@wramalho.github.io
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Prazo: Relatório de Gestão Fiscal (RGF quadrimestral)
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Prazo: Relatório de Gestão Fiscal (RGF quadrimestral)
+DTSTART:20291001
+DTSTAMP:20260720T235005Z
+UID:orcamento-br:rgf-quadrimestral:2029-10-01@wramalho.github.io
+CATEGORIES:Fiscal - LRF
+DESCRIPTION:Até 30 dias após o encerramento de cada quadrimestre\, o Pre
+ sidente da\nRepública\, os Governadores e os Prefeitos publicarão o Rela
+ tório de\nGestão Fiscal (RGF).\n\nBase legal: LRF art. 55\nFonte: https:
+ //www.planalto.gov.br/ccivil_03/leis/lcp101.htm
+ORGANIZER:MAILTO:noreply@wramalho.github.io
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Prazo: Relatório de Gestão Fiscal (RGF quadrimestral)
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Prazo: Relatório de Gestão Fiscal (RGF quadrimestral)
+DTSTART:20300130
+DTSTAMP:20260720T235005Z
+UID:orcamento-br:rgf-quadrimestral:2030-01-30@wramalho.github.io
+CATEGORIES:Fiscal - LRF
+DESCRIPTION:Até 30 dias após o encerramento de cada quadrimestre\, o Pre
+ sidente da\nRepública\, os Governadores e os Prefeitos publicarão o Rela
+ tório de\nGestão Fiscal (RGF).\n\nBase legal: LRF art. 55\nFonte: https:
+ //www.planalto.gov.br/ccivil_03/leis/lcp101.htm
+ORGANIZER:MAILTO:noreply@wramalho.github.io
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Prazo: Relatório de Gestão Fiscal (RGF quadrimestral)
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Recesso Parlamentar (dez–fev)
+DTSTART:20291223
+DTEND:20300202
+DTSTAMP:20260720T235005Z
+UID:orcamento-br:recesso-parlamentar-dez-fev-2029:2029-12-23@wramalho.gith
+ ub.io
+CATEGORIES:Recesso
+DESCRIPTION:Recesso parlamentar do Congresso Nacional de 23 de dezembro a 
+ 2 de\nfevereiro (CF art. 57 §4º). Evento _busy_ de dia inteiro.\n\nBase 
+ legal: CF art. 57 §4º\nFonte: https://www.planalto.gov.br/ccivil_03/cons
+ tituicao/constituicao.htm
+ORGANIZER:MAILTO:noreply@wramalho.github.io
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Recesso Parlamentar (julho)
+DTSTART:20290701
+DTEND:20290801
+DTSTAMP:20260720T235005Z
+UID:orcamento-br:recesso-parlamentar-julho-2029:2029-07-01@wramalho.github
+ .io
+CATEGORIES:Recesso
+DESCRIPTION:Recesso parlamentar do Congresso Nacional de 1º a 31 de julho
+ \n(CF art. 57 §4º). Evento _busy_ de dia inteiro.\n\nBase legal: CF art.
+  57 §4º\nFonte: https://www.planalto.gov.br/ccivil_03/constituicao/const
+ ituicao.htm
+ORGANIZER:MAILTO:noreply@wramalho.github.io
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR
